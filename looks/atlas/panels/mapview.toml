@@ -1,0 +1,12 @@
+city = "la"
+palette = "theme"
+dots = 420
+brightness = 250
+frame = "corners"
+[panel]
+tint = 0.0
+blur = 0
+x = 40
+y = 72
+width = 1864
+height = 1428

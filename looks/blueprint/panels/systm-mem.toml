@@ -1,0 +1,10 @@
+size = "custom"
+detail = "full"
+[frame_style]
+title = "chip"
+ticks = "both"
+[panel]
+x = 607
+y = 1208
+width = 551
+height = 292

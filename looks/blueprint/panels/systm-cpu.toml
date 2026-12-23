@@ -1,0 +1,15 @@
+size = "custom"
+detail = "more"
+interval_ms = 300
+[cpu]
+view = "3d"
+[cpu.view3d]
+shape = "3d-bars"
+[frame_style]
+title = "chip"
+ticks = "both"
+[panel]
+x = 40
+y = 1208
+width = 551
+height = 292

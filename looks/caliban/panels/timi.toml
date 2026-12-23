@@ -1,0 +1,11 @@
+frame = "off"
+[clock]
+font = "segment"
+[panel]
+tint = 0.0
+blur = 0
+x = 60
+y = 92
+width = 954
+height = 339
+font_size = 26.0

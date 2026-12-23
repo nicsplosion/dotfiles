@@ -1,0 +1,9 @@
+size = "custom"
+detail = "simple"
+[net]
+upload = "match"
+[panel]
+x = 40
+y = 667
+width = 440
+height = 203

@@ -1,0 +1,12 @@
+size = "custom"
+detail = "more"
+interval_ms = 300
+[cpu]
+view = "3d"
+[cpu.view3d]
+shape = "3d-stack"
+[panel]
+x = 420
+y = 670
+width = 500
+height = 360

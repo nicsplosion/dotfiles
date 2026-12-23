@@ -1,0 +1,13 @@
+size = "custom"
+detail = "more"
+interval_ms = 300
+[cpu]
+view = "3d"
+[cpu.view3d]
+shape = "3d-mesh"
+[panel]
+x = 1156
+y = 192
+width = 514
+height = 517
+font_size = 14.0

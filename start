@@ -1,0 +1,49 @@
+#!/usr/bin/env bash
+# Runs a look's panels on the desktop.
+#
+#   ./start LOOK [--wide] [--colors]    --wide: the 7680x2160 layout; --colors: Plasma's colors too
+#   ./start stop
+#   ./start list
+#
+# The panels are rammi's programs, found beside the installed `rammi` command or on PATH; one
+# that isn't there is skipped. They read the configs here, and save to them what you change in their settings.
+set -euo pipefail
+here=$(cd "$(dirname "$(readlink -f "$0")")" && pwd)
+slice=rammi-look.slice
+
+case ${1:-} in
+  list) ls "$here/looks"; exit ;;
+  stop) exec systemctl --user stop "$slice" ;;
+  "" | -*) sed -n '2,9s/^# \{0,1\}//p' "$0"; exit 2 ;;
+esac
+
+look=$here/looks/$1 panels=panels colors=
+[[ -d $look ]] || { echo "no look '$1'; see ./start list" >&2; exit 1; }
+for a in "${@:2}"; do
+  case $a in
+    --wide) panels=panels-wide ;;
+    --colors) colors=1 ;;
+    *) echo "unknown option $a" >&2; exit 2 ;;
+  esac
+done
+[[ -d $look/$panels ]] || { echo "$1 has no wide layout" >&2; exit 1; }
+
+if rammi=$(command -v rammi); then
+  PATH=$(dirname "$(readlink -f "$rammi")")/../lib/rammi:$PATH
+fi
+
+systemctl --user stop "$slice" 2>/dev/null || true
+if [[ $colors ]]; then
+  mkdir -p ~/.local/share/color-schemes
+  cp "$look/Look-$1.colors" ~/.local/share/color-schemes/
+  plasma-apply-colorscheme "Look-$1"
+fi
+for config in "$look/$panels"/*.toml; do
+  name=$(basename "$config" .toml)
+  read -ra cmd <<<"${name/-/ }"   # systm-cpu is `systm cpu`
+  command -v "${cmd[0]}" >/dev/null || { echo "skipped $name: ${cmd[0]} isn't on PATH"; continue; }
+  systemd-run --user --quiet --collect --slice="$slice" --unit="rammi-look-$name" \
+    --setenv=RAMMI_CONFIG="$look/rammi.toml" --setenv=PATH="$PATH" \
+    ${WAYLAND_DISPLAY:+--setenv=WAYLAND_DISPLAY="$WAYLAND_DISPLAY"} \
+    "${cmd[@]}" --panel --config "$config"
+done

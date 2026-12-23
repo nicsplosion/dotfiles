@@ -1,0 +1,12 @@
+[colors]
+theme = "dust"
+[panel]
+font_size = 12.0
+tint = 0.0
+blur = 0
+
+[themes.dust]
+border = "#1a0700"
+text = "#1a0700"
+accent = "#0a0200"
+gradient = ["#7a2c00", "#3a1200", "#0a0200"]

@@ -1,0 +1,10 @@
+album_art = "off"
+bar_style = "dots"
+[frame_style]
+title = "chip"
+ticks = "both"
+[panel]
+x = 1920
+y = 1060
+width = 440
+height = 158

@@ -1,0 +1,11 @@
+[colors]
+theme = "orbit"
+[panel]
+font_size = 11.0
+tint = 0.35
+
+[themes.orbit]
+border = "#c9ccd1"
+text = "#f2f2f2"
+accent = "#ffffff"
+gradient = ["#4a4d52", "#a4a8ae", "#ffffff"]

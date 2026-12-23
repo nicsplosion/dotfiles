@@ -1,0 +1,8 @@
+size = "custom"
+detail = "full"
+[panel]
+x = 1156
+y = 725
+width = 514
+height = 362
+font_size = 14.0

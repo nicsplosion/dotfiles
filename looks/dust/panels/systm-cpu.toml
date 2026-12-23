@@ -1,0 +1,8 @@
+size = "custom"
+frame = "corners"
+detail = "more"
+[panel]
+x = 70
+y = 592
+width = 600
+height = 270

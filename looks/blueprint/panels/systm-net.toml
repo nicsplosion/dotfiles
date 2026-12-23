@@ -1,0 +1,11 @@
+size = "custom"
+[net]
+upload = "match"
+[frame_style]
+title = "chip"
+ticks = "both"
+[panel]
+x = 1174
+y = 1208
+width = 551
+height = 292

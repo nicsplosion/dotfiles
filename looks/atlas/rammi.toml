@@ -1,0 +1,11 @@
+[colors]
+theme = "atlas"
+[panel]
+font_size = 12.0
+tint = 0.35
+
+[themes.atlas]
+border = "#c9ccd1"
+text = "#f2f2f2"
+accent = "#ffffff"
+gradient = ["#4a4d52", "#a4a8ae", "#ffffff"]

@@ -1,0 +1,10 @@
+size = "custom"
+detail = "more"
+[net]
+upload = "match"
+[panel]
+x = 900
+y = 1086
+width = 514
+height = 259
+font_size = 14.0

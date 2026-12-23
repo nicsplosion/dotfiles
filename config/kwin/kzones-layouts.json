@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Wide centre",
+    "padding": 8,
+    "zones": [
+      {
+        "x": 0,
+        "y": 0,
+        "width": 25,
+        "height": 100
+      },
+      {
+        "x": 25,
+        "y": 0,
+        "width": 50,
+        "height": 100
+      },
+      {
+        "x": 75,
+        "y": 0,
+        "width": 25,
+        "height": 100
+      }
+    ]
+  },
+  {
+    "name": "Thirds",
+    "padding": 8,
+    "zones": [
+      {
+        "x": 0,
+        "y": 0,
+        "width": 33.333,
+        "height": 100
+      },
+      {
+        "x": 33.333,
+        "y": 0,
+        "width": 33.334,
+        "height": 100
+      },
+      {
+        "x": 66.667,
+        "y": 0,
+        "width": 33.333,
+        "height": 100
+      }
+    ]
+  },
+  {
+    "name": "Halves",
+    "padding": 8,
+    "zones": [
+      {
+        "x": 0,
+        "y": 0,
+        "width": 50,
+        "height": 100
+      },
+      {
+        "x": 50,
+        "y": 0,
+        "width": 50,
+        "height": 100
+      }
+    ]
+  },
+  {
+    "name": "Centre + stacked sides",
+    "padding": 8,
+    "zones": [
+      {
+        "x": 0,
+        "y": 0,
+        "width": 25,
+        "height": 50
+      },
+      {
+        "x": 0,
+        "y": 50,
+        "width": 25,
+        "height": 50
+      },
+      {
+        "x": 25,
+        "y": 0,
+        "width": 50,
+        "height": 100
+      },
+      {
+        "x": 75,
+        "y": 0,
+        "width": 25,
+        "height": 50
+      },
+      {
+        "x": 75,
+        "y": 50,
+        "width": 25,
+        "height": 50
+      }
+    ]
+  },
+  {
+    "name": "Focus",
+    "padding": 8,
+    "zones": [
+      {
+        "x": 20,
+        "y": 0,
+        "width": 60,
+        "height": 100
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "width": 20,
+        "height": 100
+      },
+      {
+        "x": 80,
+        "y": 0,
+        "width": 20,
+        "height": 100
+      }
+    ]
+  },
+  {
+    "name": "Beside widgets (laptop)",
+    "padding": 8,
+    "zones": [
+      {
+        "x": 0,
+        "y": 0,
+        "width": 77.5,
+        "height": 100
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "width": 38.75,
+        "height": 100
+      },
+      {
+        "x": 38.75,
+        "y": 0,
+        "width": 38.75,
+        "height": 100
+      }
+    ]
+  },
+  {
+    "name": "Beside widgets (G9)",
+    "padding": 8,
+    "zones": [
+      {
+        "x": 0,
+        "y": 0,
+        "width": 22.578,
+        "height": 100
+      },
+      {
+        "x": 22.578,
+        "y": 0,
+        "width": 45.156,
+        "height": 100
+      },
+      {
+        "x": 67.734,
+        "y": 0,
+        "width": 22.578,
+        "height": 100
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "width": 90.312,
+        "height": 100
+      }
+    ]
+  }
+]

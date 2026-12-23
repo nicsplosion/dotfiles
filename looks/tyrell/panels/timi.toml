@@ -1,0 +1,8 @@
+[clock]
+font = "system"
+family = "Tektur"
+[panel]
+x = 1920
+y = 72
+width = 440
+height = 158

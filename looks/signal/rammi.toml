@@ -1,0 +1,11 @@
+[colors]
+theme = "signal"
+[panel]
+font_size = 12.0
+tint = 0.35
+
+[themes.signal]
+border = "#d8d8d8"
+text = "#f0f0f0"
+accent = "#ff2b2b"
+gradient = ["#5a0a0c", "#d11a1f", "#ff5a4f"]

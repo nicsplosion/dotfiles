@@ -1,0 +1,11 @@
+size = "custom"
+interval_ms = 300
+[cpu]
+view = "3d"
+[cpu.view3d]
+shape = "3d-bars"
+[panel]
+x = 368
+y = 1312
+width = 404
+height = 188

@@ -1,0 +1,12 @@
+frame = "off"
+[clock]
+font = "system"
+family = "Turret Road:bold"
+[panel]
+tint = 0.0
+blur = 0
+x = 576
+y = 122
+width = 1247
+height = 438
+font_size = 34.0

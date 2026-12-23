@@ -1,0 +1,7 @@
+[clock]
+font = "leds"
+[panel]
+x = 40
+y = 72
+width = 440
+height = 158

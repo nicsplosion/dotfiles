@@ -1,0 +1,13 @@
+city = "la"
+palette = "theme"
+dots = 600
+brightness = 250
+frame = "corners"
+[panel]
+tint = 0.0
+blur = 0
+x = 1750
+y = 72
+width = 2900
+height = 1618
+font_size = 14.0

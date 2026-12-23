@@ -1,0 +1,12 @@
+[colors]
+theme = "blueprint"
+[panel]
+font_size = 11.0
+tint = 0.0
+blur = 0
+
+[themes.blueprint]
+border = "#d3dde6"
+text = "#edf2f6"
+accent = "#ffffff"
+gradient = ["#6c88a3", "#adbfcf", "#ffffff"]

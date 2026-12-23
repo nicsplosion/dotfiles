@@ -1,0 +1,52 @@
+# Ghostty, in btop's colors.
+# Options: `ghostty +show-config --default --docs` or https://ghostty.org/docs/config
+
+# Same font as the panels; Ghostty has the Nerd Font symbols built in,
+# so prompt icons still work.
+font-family = Noto Sans Mono
+font-size = 11
+
+# Translucent, frosted background. background-blur asks KDE to blur behind the
+# window, which Better Blur DX handles.
+background-opacity = 0.70
+background-blur = true
+window-padding-x = 8
+window-padding-y = 6
+
+cursor-style = block
+cursor-style-blink = false
+
+# btop's Default theme. The background is Konsole's Breeze gray (#232627)
+# made 25% darker.
+background = #1a1c1d
+foreground = #cccccc
+selection-background = #6a2f2f
+selection-foreground = #eeeeee
+cursor-color = #4897d4
+palette = 0=#303030
+palette = 1=#b54040
+palette = 2=#50f095
+palette = 3=#f2e266
+palette = 4=#4897d4
+palette = 5=#923535
+palette = 6=#80d0a3
+palette = 7=#cccccc
+palette = 8=#606060
+palette = 9=#fa1e1e
+palette = 10=#50f095
+palette = 11=#f2e266
+palette = 12=#5474e8
+palette = 13=#ff40b6
+palette = 14=#80d0a3
+palette = 15=#eeeeee
+
+# KDE draws the title bar
+window-decoration = auto
+confirm-close-surface = false
+
+# Selecting text copies it straight to the clipboard, not only the primary selection.
+copy-on-select = clipboard
+
+# Middle-click pastes the regular clipboard (what Ctrl+Shift+C or a selection
+# copied), not only the primary selection.
+middle-click-action = clipboard-paste

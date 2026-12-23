@@ -1,0 +1,8 @@
+album_art = "off"
+bar_style = "dots"
+[panel]
+x = 4986
+y = 938
+width = 514
+height = 233
+font_size = 14.0

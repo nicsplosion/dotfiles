@@ -1,0 +1,15 @@
+size = "custom"
+frame = "corners"
+interval_ms = 300
+[panel]
+tint = 0.0
+blur = 0
+x = 270
+y = 110
+width = 640
+height = 600
+[cpu]
+view = "3d"
+[cpu.view3d]
+shape = "tunnel"
+brightness = 70

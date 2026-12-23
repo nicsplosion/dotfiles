@@ -1,0 +1,11 @@
+frame = "off"
+[clock]
+font = "thin"
+[panel]
+tint = 0.0
+blur = 0
+x = 2576
+y = 112
+width = 1247
+height = 438
+font_size = 34.0

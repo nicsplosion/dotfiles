@@ -1,0 +1,12 @@
+[colors]
+theme = "paper"
+[panel]
+font_size = 12.0
+tint = 0.0
+blur = 0
+
+[themes.paper]
+border = "#1a1a1a"
+text = "#111111"
+accent = "#000000"
+gradient = ["#8a8a86", "#4a4a48", "#0a0a0a"]

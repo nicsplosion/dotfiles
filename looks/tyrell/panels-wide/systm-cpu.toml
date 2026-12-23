@@ -1,0 +1,14 @@
+size = "custom"
+detail = "more"
+interval_ms = 300
+[cpu]
+view = "3d"
+[cpu.view3d]
+shape = "tunnel"
+brightness = 70
+[panel]
+x = 900
+y = 72
+width = 514
+height = 672
+font_size = 14.0

@@ -1,0 +1,11 @@
+[colors]
+theme = "tyrell"
+[panel]
+font_size = 12.0
+tint = 0.35
+
+[themes.tyrell]
+border = "#ffb000"
+text = "#ffd890"
+accent = "#fff0c4"
+gradient = ["#5c2e00", "#d17f00", "#ffd060"]

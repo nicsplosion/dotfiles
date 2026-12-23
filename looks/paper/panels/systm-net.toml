@@ -1,0 +1,12 @@
+size = "custom"
+detail = "simple"
+[net]
+upload = "match"
+[frame_style]
+title = "chip"
+ticks = "both"
+[panel]
+x = 1920
+y = 841
+width = 440
+height = 203

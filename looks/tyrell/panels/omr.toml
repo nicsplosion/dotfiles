@@ -1,0 +1,7 @@
+album_art = "off"
+bar_style = "dots"
+[panel]
+x = 1920
+y = 858
+width = 440
+height = 158

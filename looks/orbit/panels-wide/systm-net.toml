@@ -1,0 +1,8 @@
+size = "custom"
+[net]
+upload = "match"
+[panel]
+x = 3208
+y = 1481
+width = 514
+height = 209

@@ -1,0 +1,8 @@
+[frame_style]
+title = "chip"
+ticks = "both"
+[panel]
+x = 460
+y = 72
+width = 404
+height = 146

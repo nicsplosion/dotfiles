@@ -1,0 +1,11 @@
+[colors]
+theme = "monolith"
+[panel]
+font_size = 11.0
+tint = 0.35
+
+[themes.monolith]
+border = "#d8d8d8"
+text = "#f0f0f0"
+accent = "#ff2b2b"
+gradient = ["#5a0a0c", "#d11a1f", "#ff5a4f"]
