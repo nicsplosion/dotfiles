@@ -26,6 +26,7 @@ for a in "${@:2}"; do
     *) echo "unknown option $a" >&2; exit 2 ;;
   esac
 done
+[[ -d $look/$panels || $panels == panels-wide ]] || { panels=panels-wide; echo "$1 only has the 7680x2160 layout"; }
 [[ -d $look/$panels ]] || { echo "$1 has no wide layout" >&2; exit 1; }
 
 if rammi=$(command -v rammi); then
