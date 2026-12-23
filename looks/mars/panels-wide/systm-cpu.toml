@@ -1,0 +1,18 @@
+size = "custom"
+detail = "full"
+interval_ms = 2000
+
+[cpu]
+view = "3d"
+
+[cpu.view3d]
+shape = "3d-mesh"
+fade = 0
+height = 90
+dots = 192
+
+[panel]
+x = 40
+y = 415
+width = 905
+height = 961

@@ -1,11 +1,12 @@
 # dotfiles
 
-Eleven looks for KDE Plasma on Wayland. Each is one wallpaper, one palette and a set of
+Twelve looks for KDE Plasma on Wayland. Each is one wallpaper, one palette and a set of
 terminal panels ([rammi](https://github.com/nicsplosion/rammi)) in the same colors.
 
 <!-- looks -->
 | Look | | |
 |---|---|---|
+| [mars](looks/mars/) | Mars in slate blue, with a homelab side (ultrawide only) | ![mars](screenshots/mars/ultrawide.jpg) |
 | [noir](looks/noir/) | Monochrome Blade Runner 2049 | ![noir](screenshots/noir/desktop.jpg) |
 | [orbit](looks/orbit/) | Minimal monochrome | ![orbit](screenshots/orbit/desktop.jpg) |
 | [street](looks/street/) | Blade Runner 2049, foggy street | ![street](screenshots/street/desktop.jpg) |
@@ -20,7 +21,7 @@ terminal panels ([rammi](https://github.com/nicsplosion/rammi)) in the same colo
 <!-- /looks -->
 
 Shot in a virtual machine, with sample data in the panels. `street` shows the machine's own
-system info.
+system info, and `mars` is my real desktop with live data.
 
 ## What's here
 
@@ -44,7 +45,8 @@ system info.
 - **Window effects:** Better Blur DX, KDE-Rounded-Corners
 - **Icons:** [NeoLine](https://github.com/Morzilla/neoline-icons), recolored for each look
 - **Fonts:** Noto Sans Mono; [Tektur](https://fonts.google.com/specimen/Tektur) (tyrell) and
-  [Turret Road](https://fonts.google.com/specimen/Turret+Road) (dust, monolith) for the clocks
+  [Turret Road](https://fonts.google.com/specimen/Turret+Road) (dust, monolith) and
+  [Chakra Petch](https://fonts.google.com/specimen/Chakra+Petch) (mars) for the clocks
 
 ## Use a look
 

@@ -1,0 +1,12 @@
+[colors]
+theme = "mars"
+[panel]
+font_size = 13.0
+tint = 0.8
+corner_radius = 14.0
+
+[themes.mars]
+border = "#7f9bb3"
+text = "#d8e2ea"
+accent = "#d6bd98"
+gradient = ["#35506a", "#7d9cb6", "#cfdde8"]

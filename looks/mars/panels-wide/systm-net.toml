@@ -1,0 +1,9 @@
+size = "custom"
+detail = "more"
+[net]
+upload = "match"
+[panel]
+x = 5709
+y = 415
+width = 657
+height = 394

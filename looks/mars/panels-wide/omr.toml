@@ -1,0 +1,9 @@
+album_art = "dots"
+bar_style = "dots"
+cover_dots = 128
+
+[panel]
+x = 1572
+y = 716
+width = 785
+height = 316
